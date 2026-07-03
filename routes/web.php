@@ -49,6 +49,7 @@ Route::resource('sales', SaleController::class);
 Route::get('pdf/{sale}', [SaleController::class, 'generatePdf'])->name('sales.pdf');
 
 Route::resource('consigneds', ConsignedController::class);
+Route::get('consigneds/{consigned}/pdf', [ConsignedController::class, 'generatePdf'])->name('consigneds.pdf');
 
 /**
  * Fallback: qualquer rota desconhecida volta para a raiz (evita cair em 404 durante testes).
